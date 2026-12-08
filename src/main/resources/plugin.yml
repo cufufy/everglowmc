@@ -1,0 +1,5 @@
+name: EverglowMC
+version: '1.0.0'
+main: io.github.cufufy.everglowmc.EverglowMC
+api-version: '26.3'
+description: Celebrate first-time joins with fireworks for everyone.
